@@ -406,7 +406,7 @@ function toast(msg, bad) { const t = $('#toast'); t.textContent = msg; t.classNa
    - 'gas':  deze pagina draait binnen Google Apps Script zelf
    - 'demo': geen van beide; alles gebeurt in het geheugen                                 */
 // ▼ Alleen invullen in de versie op GitHub Pages: de link van je implementatie (eindigt op /exec)
-const API_URL = 'PLAK-HIER-JE-EXEC-LINK';
+const API_URL = 'https://script.google.com/macros/s/AKfycbydT_XShYn_yVa7CzKAF4mS-tLlyTwAzmjYpSHihxMITPmlKifxqTw9H_0pP6jrmGITsA/exec';
 const MODE = (window.google && google.script && google.script.run) ? 'gas' : /^https:\/\/script\.google\.com\/.+\/exec$/.test(API_URL) ? 'site' : 'demo';
 const LIVE = MODE !== 'demo';
 const GEEN_VERBINDING = 'Geen verbinding met de server. Controleer je internet en probeer het opnieuw.';
